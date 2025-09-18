@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Currículum — Yacsyri Miranda Contreras</title>
+  <style>
+    :root{
+      --accent:#2563eb; /* azul */
+      --accent-light:#dbeafe;
+      --muted:#374151;
+      --bg:#f9fafb;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      background:var(--bg);
+      color:#111;
+    }
+    .container{
+      max-width:900px;
+      margin:32px auto;
+      padding:24px;
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    }
+    .header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      border-bottom:3px solid var(--accent);
+      padding-bottom:16px;
+    }
+    .photo{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid var(--accent);
+    }
+    h1{margin:0;font-size:28px;color:var(--accent)}
+    .contact{margin-left:auto;text-align:right;font-size:14px;color:var(--muted)}
+    .contact a{color:var(--accent);text-decoration:none}
+    .section{margin-top:24px}
+    h2{margin:0 0 10px;font-size:20px;color:var(--accent)}
+    p.lead{margin:10px 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 280px;gap:24px}
+    .card{background:var(--accent-light);padding:16px;border-radius:10px}
+    ul{padding-left:18px;margin:0}
+    .skill{display:inline-block;padding:6px 10px;margin:6px 6px 0 0;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;font-size:13px}
+    .footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:820px){.grid{grid-template-columns:1fr}.contact{text-align:left;margin-top:8px}}
+    @media print{body{background:#fff} .container{box-shadow:none;border-radius:0}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <!-- Aquí puedes poner tu foto reemplazando "foto.jpg" por la ruta de tu imagen -->
+      <img src="foto.jpg" alt="Foto de Yacsyri Miranda Contreras" class="photo">
+      
+      <div>
+        <h1>Yacsyri Miranda Contreras</h1>
+        <p style="margin:6px 0;color:var(--muted)">Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital</p>
+        <p style="margin:0;color:var(--muted)">Experta en redes · Creación de apps · Manejo de HTML</p>
+      </div>
+
+      <div class="contact">
+        <div><strong>Correo:</strong> <a href="mailto:yacsyricontreras@gmail.com">yacsyricontreras@gmail.com</a></div>
+        <div><strong>Tel:</strong> <a href="tel:+5217121968345">712 196 8345</a></div>
+        <div><strong>Dirección:</strong> La Estancia, Acambay de Ruiz Castañeda</div>
+      </div>
+    </header>
+
+    <section class="section grid">
+      <div>
+        <div class="card">
+          <h2>Perfil profesional</h2>
+          <p class="lead">Soy estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital con interés en redes, desarrollo de aplicaciones y tecnologías web. Me destaco por mi capacidad de aprendizaje, trabajo en equipo y pasión por construir soluciones prácticas y escalables.</p>
+
+          <h2>Experiencia relevante</h2>
+          <ul>
+            <li><strong>Proyecto de redes (Universidad)</strong> — Diseño y configuración de redes LAN, gestión de dispositivos y pruebas de rendimiento.</li>
+            <li><strong>Desarrollo de app móvil (Proyecto académico)</strong> — Participé en la creación de una aplicación básica usando tecnologías híbridas para la gestión de eventos.</li>
+          </ul>
+
+          <h2>Educación</h2>
+          <ul>
+            <li>Ingeniería en Tecnologías de la Información e Innovación Digital — En curso</li>
+            <li>Curso / Certificado en redes y administración (añadir detalles si aplica)</li>
+          </ul>
+
+          <h2>Habilidades</h2>
+          <div>
+            <span class="skill">Redes</span>
+            <span class="skill">Creación de apps</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Trabajo en equipo</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Proyectos</h2>
+          <ul>
+            <li><strong>Monitor de red (mini proyecto)</strong> — Herramienta para visualizar estado de dispositivos en la red.</li>
+            <li><strong>App de registro</strong> — App para registro de usuarios con base de datos local.</li>
+            <li>Otros proyectos académicos y personales — Añadir enlaces o repositorios si los tienes.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h2>Contacto</h2>
+          <p style="margin:6px 0">yacsyricontreras@gmail.com</p>
+          <p style="margin:6px 0">712 196 8345</p>
+          <p style="margin:6px 0">La Estancia, Acambay de Ruiz Castañeda</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2>Habilidades técnicas</h2>
+          <ul>
+            <li>Configuración de redes LAN/WAN</li>
+            <li>Diagnóstico y resolución de problemas de conectividad</li>
+            <li>Desarrollo web básico (HTML, CSS, JS)</li>
+            <li>Desarrollo de aplicaciones móviles (híbridas)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2>Idiomas</h2>
+          <ul>
+            <li>Español — Nativo</li>
+            <li>Inglés — Intermedio (añadir nivel exacto si lo deseas)</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <div class="footer">Documento generado: Currículum de Yacsyri Miranda Contreras</div>
+  </main>
+</body>
+</html>
+
